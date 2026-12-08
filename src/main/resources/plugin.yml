@@ -1,0 +1,26 @@
+name: KatilKim
+version: '${project.version}'
+main: az.katilkim.KatilKim
+api-version: '26.1'
+description: Among Us ve Murder Mystery mexanikalı Katil Kim? mini oyunu
+softdepend: [DecentHolograms, LibsDisguises, packetevents]
+commands:
+  katil:
+    description: Katil Kim? əsas komandası
+    usage: /katil help
+  adamelave:
+    description: Oyunçunu slota əlavə et
+    usage: /adamelave et <slot> <oyuncu>
+  adamsil:
+    description: Slotdan oyunçunu sil
+    usage: /adamsil <slot>
+  adamelavetlobby:
+    description: Slot lobi koordinatını qeyd et
+    usage: /adamelavetlobby player <slot>
+permissions:
+  katilkim.admin:
+    description: Bütün idarəetmə komandaları
+    default: op
+  katilkim.play:
+    description: Oyuna qoşulma və çıxma
+    default: true

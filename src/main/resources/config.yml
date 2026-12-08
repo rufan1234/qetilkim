@@ -1,0 +1,61 @@
+# ===== KATİL KİM? — config.yml =====
+# Renk kodları: & işareti (örn. &c = kırmızı)
+
+game:
+  slots: 8                  # Lobi slot sayısı (= maksimum oyuncu)
+  min-players: 2            # Minimum oyuncu
+  killers: 1                # Katil sayısı (masum sayısı = oyuncu - katil)
+  selection-countdown: 10   # Katil seçim geri sayımı (saniye)
+  result-screen-seconds: 8  # Kazanma ekranı süresi, sonra lobiye dönüş
+
+sounds:
+  countdown-tick: "minecraft:block.note_block.pling"
+  countdown-final: "minecraft:entity.experience_orb.pickup"
+  selection-done: "minecraft:entity.lightning_bolt.thunder"
+  game-start: "minecraft:entity.ender_dragon.growl"
+  killer-win: "minecraft:entity.warden.roar"
+  innocent-win: "minecraft:entity.ender_dragon.death"
+  death: "minecraft:entity.player.death"
+
+messages:
+  prefix: "&8[&cKatil Kim?&8] &7"
+  no-permission: "%prefix%&cBu komut için yetkin yok."
+  player-only: "%prefix%&cBu komut sadece oyuncular içindir."
+  unknown-sub: "%prefix%&cBilinmeyen alt komut. &e/katil help"
+  invalid-slot: "%prefix%&cGeçersiz slot. 1-%max% arası bir sayı gir."
+  player-not-found: "%prefix%&cOyuncu bulunamadı: &e%player%"
+  slot-taken: "%prefix%&cSlot %slot% dolu: &e%player%"
+  slot-added: "%prefix%&e%player% &7oyuncusu &aSlot %slot%&7'a eklendi."
+  slot-removed: "%prefix%&aSlot %slot% boşaltıldı."
+  slot-empty: "%prefix%&cSlot %slot% zaten boş."
+  lobby-set: "%prefix%&aSlot %slot% lobi koordinatı kaydedildi."
+  loc-set: "%prefix%&a%what% kaydedildi."
+  joined: "%prefix%&aOyuna katıldın! Slotun: &e%slot%"
+  left: "%prefix%&7Oyundan ayrıldın."
+  already-in: "%prefix%&cZaten oyundasın."
+  not-in: "%prefix%&cOyunda değilsin."
+  game-full: "%prefix%&cOyun dolu."
+  game-running: "%prefix%&cOyun şu anda devam ediyor."
+  need-players: "%prefix%&cEn az %min% oyuncu gerekli. (Şu an: %count%)"
+  need-lobby-slots: "%prefix%&cŞu slotların lobi koordinatı eksik: &e%slots%"
+  arena-created: "%prefix%&aArena oluşturuldu."
+  arena-deleted: "%prefix%&cArena silindi."
+  arena-missing: "%prefix%&cÖnce &e/katil create &cile arena oluştur."
+  stopped: "%prefix%&cOyun yöneticiye ait komutla durduruldu."
+  reloaded: "%prefix%&aConfig yeniden yüklendi."
+  reset-done: "%prefix%&aOyun durumu sıfırlandı."
+  start-ok: "%prefix%&aOyun başlatılıyor..."
+  not-waiting: "%prefix%&cOyun şu an başlatılamaz (durum: %state%)."
+  kill-title: "&4&lÖLDÜRÜLDÜN"
+  kill-subtitle: "&7Seyirci modundasın"
+  selecting-title: "&c&lKATİL SEÇİLİYOR..."
+  selected-title: "&4&lKATİL SEÇİLDİ!"
+  you-killer-title: "&4&lKATİLSİN"
+  you-killer-subtitle: "&cMasumları yakala! Diğer katiller kırmızı görünür."
+  you-innocent-title: "&a&lMASUMSUN"
+  you-innocent-subtitle: "&7Görevleri tamamla ve kaç!"
+  game-start-title: "&6&lOYUN BAŞLADI!"
+  game-start-subtitle: "&eBol şans!"
+  killer-win-title: "&4&lKATİL KAZANDI!"
+  innocent-win-title: "&a&lMASUMLAR KAZANDI!"
+  aborted: "%prefix%&cYeterli oyuncu kalmadı, oyun iptal edildi."
